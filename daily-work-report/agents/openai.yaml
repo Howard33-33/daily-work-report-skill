@@ -1,0 +1,7 @@
+interface:
+  display_name: "Daily Work Report"
+  short_description: "Turn spoken work notes into a formal daily report"
+  default_prompt: "Use $daily-work-report to turn my spoken work notes into a formal daily report."
+
+policy:
+  allow_implicit_invocation: true
